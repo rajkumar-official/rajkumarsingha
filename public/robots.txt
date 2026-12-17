@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rajkumarsingha.onrender.com/sitemap.xml
