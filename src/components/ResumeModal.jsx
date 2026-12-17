@@ -172,7 +172,6 @@ const ResumeModal = ({ isOpen, onClose }) => {
                       <option value="Hiring / Recruitment">
                         Hiring / Recruitment
                       </option>
-                      <option value="Freelance Project">Freelance Project</option>
                       <option value="Networking">Networking</option>
                       <option value="Other">Other</option>
                     </Field>
