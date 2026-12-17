@@ -44,14 +44,12 @@ export const profile = {
   tagline:
     "I design, build and ship secure, scalable, production-grade software — owning products end-to-end from architecture to deployment.",
   summary:
-    "Software Engineer with 4+ years of experience across full-stack web development and product ownership, specializing in Next.js, React, Node.js, TypeScript, Express.js, PostgreSQL and MongoDB, with working knowledge of AWS and Azure. Currently a Senior Software Engineer at Tech Exactly, owning products end-to-end — including a HIPAA-compliant healthcare claims platform and a multi-tenant SaaS API platform for psychometric assessments.",
+    "Software Engineer with 4+ years of experience across full-stack web development and product ownership, specializing in Next.js, React, Node.js, TypeScript, Express.js, PostgreSQL and MongoDB, with working knowledge of AWS and Azure. Currently a Senior Software Engineer at Tech Exactly, owning products end-to-end across healthcare and SaaS domains.",
   email: "rajkumarsinghaofficial@gmail.com",
   phone: "+91 9083960663",
   location: "Sabang, West Bengal, India",
-  mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29563.10647888023!2d87.5988833!3d22.14928625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02cbaf199e8019%3A0xa09be04d4cb645a1!2sBhua%2C%20West%20Bengal%20721144!5e0!3m2!1sen!2sin!4v1737015376843!5m2!1sen!2sin",
-  resumeUrl: "/raj-kumar-singha-sde.pdf",
-  photo: "/raj_kumar.jpg",
+  resumeUrl: "/raj-kumar-singha-sde-2.pdf",
+  photo: "/raj_kumar_singha.webp",
   logo: "/raj-logo.png",
 };
 
@@ -166,8 +164,8 @@ export const experiences = [
     current: true,
     points: [
       "Full ownership of product delivery across frontend, backend and deployment.",
-      "Built EOB-MAX, a HIPAA-compliant healthcare claims platform for attorneys and medical practices, from the ground up.",
-      "Sole engineer on Psychometric Insights — a multi-tenant SaaS API platform — owning backend, frontend and deployment end-to-end.",
+      "Built a HIPAA-compliant healthcare claims platform from the ground up, covering claims processing, secure document handling and audit-compliant workflows.",
+      "Sole engineer on a multi-tenant SaaS assessment API platform — owning backend, frontend and deployment end-to-end.",
     ],
     tech: ["Next.js", "Node.js", "TypeScript", "PostgreSQL", "AWS"],
   },
@@ -196,26 +194,26 @@ export const experiences = [
 ];
 
 export const projects = [
-  {
-    title: "Psychometric Insights",
-    kind: "Multi-Tenant SaaS API Platform",
-    period: "2026 — Present",
-    featured: true,
-    description:
-      "SaaS platform providing psychometric assessment APIs that schools, colleges and companies integrate into their own products. Admin & client panels manage multilingual question sets (US, UK, Haiti, Hindi, Spanish and more); end-users get score bands via API with zero user data stored on the platform.",
-    highlight: "Sole engineer — backend, frontend & deployment",
-    tech: ["Next.js", "Node.js", "TypeScript", "PostgreSQL", "AWS"],
-  },
-  {
-    title: "EOB-MAX",
-    kind: "HIPAA-Compliant Healthcare Claims Platform",
-    period: "2026",
-    featured: true,
-    description:
-      "Secure claims platform managing EOB, AOB and CMS-1500 forms, medical records, billing data and claim documents. APIs for practices, claims, audit logs and auth, with file hashing, pre-signed document viewing, PHI/PII isolation and immutable audit logs.",
-    highlight: "Built from the ground up, HIPAA-focused",
-    tech: ["Node.js", "Express", "React", "PostgreSQL", "AWS S3"],
-  },
+  // {
+  //   title: "Psychometric Assessment Platform",
+  //   kind: "Multi-Tenant SaaS API Platform",
+  //   period: "2026 — Present",
+  //   featured: true,
+  //   description:
+  //     "SaaS platform providing psychometric assessment APIs that schools, colleges and companies integrate into their own products. Admin & client panels manage multilingual question sets across several locales; end-users get score bands via API with zero user data stored on the platform.",
+  //   highlight: "Sole engineer — backend, frontend & deployment",
+  //   tech: ["Next.js", "Node.js", "TypeScript", "PostgreSQL", "AWS"],
+  // },
+  // {
+  //   title: "Healthcare Claims Platform",
+  //   kind: "HIPAA-Compliant Healthcare Claims Platform",
+  //   period: "2026",
+  //   featured: true,
+  //   description:
+  //     "Secure claims platform for attorneys and medical practices, managing claims, medical records, billing data and claim documents with a strong focus on HIPAA-aligned data handling and audit-compliant workflows.",
+  //   highlight: "Built from the ground up, HIPAA-focused",
+  //   tech: ["Node.js", "Express", "React", "PostgreSQL", "AWS S3"],
+  // },
   {
     title: "Watnxt",
     kind: "Job & Internship Matching Platform",

@@ -115,7 +115,7 @@ const Contact = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.55 }}
-            className="flex flex-col gap-4"
+            className="flex h-full flex-col justify-center gap-4"
           >
             {contactChannels.map(({ label, value, href, icon: Icon }) => (
               <a
@@ -139,7 +139,7 @@ const Contact = () => {
               </a>
             ))}
 
-            <div className="card overflow-hidden">
+            {/* <div className="card overflow-hidden">
               <iframe
                 src={profile.mapEmbedUrl}
                 className="h-56 w-full grayscale transition-all duration-500 hover:grayscale-0 dark:opacity-80"
@@ -148,7 +148,7 @@ const Contact = () => {
                 referrerPolicy="no-referrer"
                 allowFullScreen
               />
-            </div>
+            </div> */}
           </motion.div>
 
           {/* Form */}
