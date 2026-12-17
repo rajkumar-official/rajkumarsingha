@@ -30,6 +30,15 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Close the mobile dropdown as soon as the page scrolls, instead of
+  // letting it float over content the user is trying to scroll past.
+  useEffect(() => {
+    if (!isOpen) return;
+    const closeOnScroll = () => setIsOpen(false);
+    window.addEventListener("scroll", closeOnScroll, { passive: true });
+    return () => window.removeEventListener("scroll", closeOnScroll);
+  }, [isOpen]);
+
   const handleNavClick = () => setIsOpen(false);
 
   return (
